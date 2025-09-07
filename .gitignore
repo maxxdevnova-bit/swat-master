@@ -1,0 +1,13 @@
+# See https://help.github.com/ignore-files/ for more about ignoring files.
+
+# dependencies
+vendor/
+node_modules/
+
+# misc
+.DS_Store
+.env
+.idea/
+.php-cs-fixer.cache
+*.swp
+
